@@ -1,0 +1,17 @@
+python-dotenv>=1.0.0
+fastapi==0.115.6
+uvicorn==0.34.0
+sqlalchemy==2.0.36
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+httpx==0.28.1
+pydantic==2.10.3
+yfinance>=0.2.50
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Payment SDKs (install as needed)
+# alipay-sdk-python          # 支付宝 — pip install alipay-sdk-python
+# wechatpay-python           # 微信支付 — pip install wechatpay-python
+# stripe                     # Stripe国际卡 — pip install stripe
